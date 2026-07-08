@@ -1,0 +1,11 @@
+config_path,avg_steps,avg_reward,avg_evacuated,avg_deactivated
+./eval_configs/config_1.json,116.6,1.6884413263626499,3.7,0.1
+./eval_configs/config_10.json,600.0,-63.07999999999987,0.0,0.4
+./eval_configs/config_2.json,215.2,-2.7450901293459404,3.5,0.1
+./eval_configs/config_3.json,610.1,-142.76748131515777,0.0,2.7
+./eval_configs/config_4.json,1000.0,-219.51254890730942,0.0,1.7
+./eval_configs/config_5.json,399.4,-55.98879012795517,0.0,2.0
+./eval_configs/config_6.json,237.6,-31.252711023254886,0.0,2.9
+./eval_configs/config_7.json,286.7,-101.61579176060602,0.0,3.6
+./eval_configs/config_8.json,600.0,-61.93121733149034,0.0,0.6
+./eval_configs/config_9.json,600.0,-48.13999999999933,0.0,0.1
