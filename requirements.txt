@@ -1,0 +1,6 @@
+gymnasium
+numpy
+pygame
+torch
+pandas
+jupyter
